@@ -1,7 +1,6 @@
 ### Fiza
 
-CS graduate from Pakistan. Learning AI engineering by building
-not by watching tutorials.
+CS graduate from Pakistan. Learning AI engineering by building.
 
 Currently working on RAG pipelines, agentic systems and production APIs.
 Next: edge AI for healthcare in low-resource environments.
